@@ -520,68 +520,25 @@ html[lang="ar"] .hero-copy h1 {
 
 .visual-frame {
   position: relative;
-  width: min(100%, 520px);
+  width: min(100%, 430px);
   margin-inline: auto;
-  aspect-ratio: 520 / 620;
-  padding: 18px;
+  aspect-ratio: 1696 / 2528;
+  padding: 12px;
   border: 1px solid var(--line);
-  border-radius: 32px;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.015));
-  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.45), inset 0 0 60px rgba(56, 224, 201, 0.05);
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), 0 0 60px rgba(56, 224, 201, 0.08);
   overflow: hidden;
 }
 
-.visual-frame::before {
-  content: "";
-  position: absolute;
-  inset: -40%;
-  background: conic-gradient(from 0deg, transparent, rgba(56, 224, 201, 0.12), transparent 35%);
-  animation: spin 18s linear infinite;
-}
-
-.visual-frame::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: repeating-linear-gradient(to bottom, transparent 0 3px, rgba(255, 255, 255, 0.018) 3px 4px);
-}
-
-@keyframes spin {
-  to { transform: rotate(360deg); }
-}
-
-.hero-svg {
+.hero-image {
   position: relative;
   z-index: 1;
+  display: block;
   width: 100%;
   height: 100%;
-}
-
-.visual-caption {
-  position: absolute;
-  z-index: 2;
-  padding: 8px 13px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: rgba(7, 11, 22, 0.72);
-  backdrop-filter: blur(10px);
-  color: var(--text);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.visual-caption-a {
-  inset-block-start: 16%;
-  inset-inline-start: -6%;
-}
-
-.visual-caption-b {
-  inset-block-end: 17%;
-  inset-inline-end: -4%;
-  color: var(--gold);
+  object-fit: cover;
+  border-radius: 18px;
 }
 
 .scroll-cue {
@@ -1367,7 +1324,7 @@ html[lang="ar"] .contact-copy h2 {
   }
 
   .visual-frame {
-    max-width: 440px;
+    max-width: 400px;
   }
 
   .scroll-cue {
@@ -1449,12 +1406,14 @@ html[lang="ar"] .contact-copy h2 {
     gap: 0;
   }
 
-  .visual-caption-a {
-    inset-inline-start: 0;
+  .visual-frame {
+    max-width: 330px;
+    padding: 8px;
+    border-radius: 22px;
   }
 
-  .visual-caption-b {
-    inset-inline-end: 0;
+  .hero-image {
+    border-radius: 14px;
   }
 
   .footer-inner {

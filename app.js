@@ -34,6 +34,7 @@ const translations = {
     heroTag1: "17-year-old inventor",
     heroTag2: "One shared dream",
     heroTag3: "An unpredictable AI",
+    heroImageAlt: "Promotional poster for The Dream Architect",
 
     loglineLabel: "LOGLINE",
     loglineText:
@@ -159,6 +160,7 @@ const translations = {
     heroTag1: "Inventeur de 17 ans",
     heroTag2: "Un rêve partagé",
     heroTag3: "Une IA imprévisible",
+    heroImageAlt: "Affiche promotionnelle de L'Architecte des Rêves",
 
     loglineLabel: "LOGLINE",
     loglineText:
@@ -284,6 +286,7 @@ const translations = {
     heroTag1: "مخترع يبلغ 17 عاماً",
     heroTag2: "حلم مشترك",
     heroTag3: "ذكاء اصطناعي لا يمكن توقعه",
+    heroImageAlt: "ملصق ترويجي لفيلم مهندس الأحلام",
 
     loglineLabel: "فكرة الفيلم",
     loglineText:
@@ -433,6 +436,11 @@ function setLanguage(lang) {
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     const key = el.getAttribute("data-i18n-aria");
     if (dict[key] !== undefined) el.setAttribute("aria-label", dict[key]);
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-alt");
+    if (dict[key] !== undefined) el.setAttribute("alt", dict[key]);
   });
 
   document.title = dict.metaTitle;
