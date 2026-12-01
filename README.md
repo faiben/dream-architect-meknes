@@ -33,4 +33,9 @@ Then visit `http://localhost:8080`.
 
 ## Contact form
 
-The form validates required fields and opens the visitor's email app with a pre-filled message. It does not send data to a server. Replace the mailto approach with a real endpoint if you want submissions stored directly.
+The form posts directly to Web3Forms and shows an inline success or error message in the visitor's chosen language. Submissions appear in the Web3Forms dashboard and are emailed to the account owner.
+
+- Access key: stored in `index.html` as the hidden `access_key` field. Web3Forms access keys are public form identifiers; rotate the key in the Web3Forms dashboard if needed.
+- Spam protection: a hidden `botcheck` field is included.
+- Reply-to: Web3Forms uses the visitor's `email` field automatically.
+- Direct contact: `faical.benhaida@gmail.com` and `+212 724821739` remain visible in the contact section.

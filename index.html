@@ -464,7 +464,11 @@
             </div>
           </div>
 
-          <form class="contact-form reveal" id="collabForm" action="mailto:hello@example.com" method="post" enctype="text/plain" novalidate>
+          <form class="contact-form reveal" id="collabForm" action="https://api.web3forms.com/submit" method="post" novalidate>
+            <input type="hidden" name="access_key" value="c6b6d484-c269-4c8b-a863-f224a5b94e91" />
+            <input type="hidden" name="subject" id="formSubject" value="Collaboration request — The Dream Architect (Meknes)" />
+            <input type="hidden" name="from_name" value="The Dream Architect Website" />
+            <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="field-row">
               <div class="field">
                 <label for="cfName" data-i18n="formName">Full name</label>
@@ -497,7 +501,7 @@
               <span data-i18n="formSubmit">Send my proposal</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
             </button>
-            <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="formNote">Your email app will open with the message ready to send.</p>
+            <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="formNote">I'll get back to you as soon as possible.</p>
           </form>
         </div>
       </section>

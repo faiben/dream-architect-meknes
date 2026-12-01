@@ -1,7 +1,8 @@
 /* ============================================================
    THE DREAM ARCHITECT — language + interaction logic
    ------------------------------------------------------------
-   Replace CONTACT_EMAIL below with the real production address.
+   CONTACT_EMAIL is the visible reply address. Form submissions
+   are handled by Web3Forms using the access key in index.html.
    ============================================================ */
 
 const CONTACT_EMAIL = "faical.benhaida@gmail.com";
@@ -123,7 +124,10 @@ const translations = {
     interest4: "Distribution / tourism / impact",
     formMessage: "Your message",
     formSubmit: "Send my proposal",
-    formNote: "Your email app will open with the message ready to send.",
+    formNote: "I'll get back to you as soon as possible.",
+    formSending: "Sending…",
+    formSuccess: "Thank you — your message has been sent. I'll be in touch soon.",
+    formError: "Something went wrong. Please email me directly instead.",
     mailSubject: "Collaboration request",
 
     footerTagline: "A local story. A global ambition.",
@@ -245,7 +249,10 @@ const translations = {
     interest4: "Distribution / tourisme / impact",
     formMessage: "Votre message",
     formSubmit: "Envoyer ma proposition",
-    formNote: "Votre messagerie s'ouvrira avec le message prêt à être envoyé.",
+    formNote: "Je vous répondrai dès que possible.",
+    formSending: "Envoi…",
+    formSuccess: "Merci — votre message a été envoyé. Je vous répondrai bientôt.",
+    formError: "Une erreur est survenue. Écrivez-moi directement à la place.",
     mailSubject: "Demande de collaboration",
 
     footerTagline: "Une histoire locale. Une ambition mondiale.",
@@ -367,7 +374,10 @@ const translations = {
     interest4: "التوزيع / السياحة / الأثر",
     formMessage: "رسالتكم",
     formSubmit: "إرسال مقترحي",
-    formNote: "سيفتح تطبيق البريد لديكم برسالة جاهزة للإرسال.",
+    formNote: "سأرد عليكم في أقرب وقت ممكن.",
+    formSending: "جارٍ الإرسال…",
+    formSuccess: "شكراً لك — أُرسلت رسالتك. سأتواصل معك قريباً.",
+    formError: "حدث خطأ. يُرجى مراسلتي مباشرة بدلاً من ذلك.",
     mailSubject: "طلب تعاون",
 
     footerTagline: "حكاية محلية. طموح عالمي.",
@@ -436,6 +446,9 @@ function setLanguage(lang) {
   const ogDesc = document.querySelector('meta[property="og:description"]');
   if (ogDesc) ogDesc.setAttribute("content", dict.metaDesc);
 
+  const formSubject = document.getElementById("formSubject");
+  if (formSubject) formSubject.value = `${dict.mailSubject} — The Dream Architect (Meknes)`;
+
   langButtons.forEach((btn) => {
     const active = btn.dataset.lang === lang;
     btn.classList.toggle("is-active", active);
@@ -498,9 +511,11 @@ function setupReveals() {
 function setupContact() {
   contactEmailLink.textContent = CONTACT_EMAIL;
   contactEmailLink.href = `mailto:${CONTACT_EMAIL}`;
-  form.action = `mailto:${CONTACT_EMAIL}`;
 
-  form.addEventListener("submit", (event) => {
+  const submitButton = form.querySelector('button[type="submit"]');
+  const submitLabel = submitButton.querySelector("span");
+
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     if (!form.checkValidity()) {
@@ -509,25 +524,41 @@ function setupContact() {
     }
 
     const dict = translations[currentLang];
-    const data = new FormData(form);
-    const lines = [
-      `${dict.formName}: ${data.get("name") || ""}`,
-      `${dict.formEmail}: ${data.get("email") || ""}`,
-      `${dict.formOrg}: ${data.get("organisation") || ""}`,
-      `${dict.formInterest}: ${data.get("interest") || ""}`,
-      "",
-      `${dict.formMessage}:`,
-      data.get("message") || ""
-    ];
+    const originalLabel = dict.formSubmit;
 
-    const subject = `${dict.mailSubject} — The Dream Architect (Meknes)`;
-    const body = lines.join("\n");
+    formNote.classList.remove("is-success", "is-error");
+    formNote.textContent = dict.formSending;
+    submitButton.disabled = true;
+    submitLabel.textContent = dict.formSending;
 
-    window.location.href =
-      `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" }
+      });
 
-    formNote.textContent = dict.formNote;
-    formNote.classList.add("is-success");
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Web3Forms submission failed");
+      }
+
+      form.reset();
+      const formSubject = document.getElementById("formSubject");
+      if (formSubject) {
+        formSubject.value = `${dict.mailSubject} — The Dream Architect (Meknes)`;
+      }
+      formNote.textContent = dict.formSuccess;
+      formNote.classList.add("is-success");
+    } catch (error) {
+      console.error("Web3Forms error:", error);
+      formNote.textContent = dict.formError;
+      formNote.classList.add("is-error");
+    } finally {
+      submitButton.disabled = false;
+      submitLabel.textContent = originalLabel;
+    }
   });
 }
 
