@@ -1373,6 +1373,15 @@ html[lang="ar"] .contact-copy h2 {
     padding: 78px 0;
   }
 
+  .hero {
+    padding-top: calc(var(--header-h) + 36px);
+    padding-bottom: 76px;
+  }
+
+  .hero-grid {
+    gap: 38px;
+  }
+
   .hero-copy h1 {
     font-size: clamp(2.7rem, 12vw, 4rem);
   }
