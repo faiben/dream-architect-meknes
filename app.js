@@ -63,6 +63,10 @@ const translations = {
     loc3Text: "The giant granaries turn into a maze: another defeat, and the moment Saïd learns he can change the rules.",
     loc4Title: "Volubilis / Walili",
     loc4Text: "Roman columns and mosaics frame the final confrontation between memory, machine and imagination.",
+    loc1ImageAlt: "Bab Mansour gate in Meknes",
+    loc2ImageAlt: "The Medina of Meknes",
+    loc3ImageAlt: "Heri es-Swani granaries in Meknes",
+    loc4ImageAlt: "Roman ruins of Volubilis",
 
     meknesKicker: "WHY MEKNES",
     meknesTitle: "Meknes isn't a backdrop. It's a character.",
@@ -189,6 +193,10 @@ const translations = {
     loc3Text: "Les immenses greniers se transforment en labyrinthe : une défaite de plus, et le moment où Saïd comprend qu'il peut changer les règles.",
     loc4Title: "Volubilis / Walili",
     loc4Text: "Colonnes romaines et mosaïques servent de décor à l'affrontement final entre mémoire, machine et imagination.",
+    loc1ImageAlt: "Porte Bab Mansour à Meknès",
+    loc2ImageAlt: "La Médina de Meknès",
+    loc3ImageAlt: "Les greniers Heri es-Swani à Meknès",
+    loc4ImageAlt: "Ruines romaines de Volubilis",
 
     meknesKicker: "POURQUOI MEKNÈS",
     meknesTitle: "Meknès n'est pas un décor. C'est un personnage.",
@@ -315,6 +323,10 @@ const translations = {
     loc3Text: "تتحول المخازن العملاقة إلى متاهة؛ خسارة أخرى، واللحظة التي يكتشف فيها سعيد أنه يستطيع تغيير القواعد.",
     loc4Title: "فولوبيليس / وليلي",
     loc4Text: "أعمدة رومانية وفسيفساء تحيط بالمواجهة الأخيرة بين الذاكرة والآلة والخيال.",
+    loc1ImageAlt: "باب منصور في مكناس",
+    loc2ImageAlt: "مدينة مكناس القديمة",
+    loc3ImageAlt: "مخازن هري السواني في مكناس",
+    loc4ImageAlt: "الآثار الرومانية في فولوبيليس",
 
     meknesKicker: "لماذا مكناس",
     meknesTitle: "مكناس ليست خلفية، بل هي شخصية في الفيلم.",
