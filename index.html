@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070b16" />
+    <title>The Dream Architect — A Meknes Sci-Fi Project</title>
+    <meta
+      name="description"
+      content="A Moroccan science-fiction feature in development in Meknes. Discover the story, the vision and opportunities to co-produce, collaborate and build local talent."
+    />
+    <meta property="og:title" content="The Dream Architect — A Meknes Sci-Fi Project" />
+    <meta
+      property="og:description"
+      content="A homegrown sci-fi film born in the streets of Meknes. Invest, collaborate, and help build the next generation of Moroccan film talent."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+    <!-- Reusable line icons -->
+    <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-arch" viewBox="0 0 24 24">
+        <path d="M4 21V10a8 8 0 0 1 16 0v11" />
+        <path d="M8 21V11a4 4 0 0 1 8 0v10" />
+        <path d="M2 21h20" />
+      </symbol>
+      <symbol id="i-souk" viewBox="0 0 24 24">
+        <path d="M3 9h18l-2-5H5L3 9Z" />
+        <path d="M5 9v11h14V9" />
+        <path d="M9 20v-6h6v6" />
+        <path d="M7 9 6 4m5 5V4m5 5 1-5" />
+      </symbol>
+      <symbol id="i-granary" viewBox="0 0 24 24">
+        <path d="M3 21V9a3 3 0 0 1 6 0v12" />
+        <path d="M9 21V9a3 3 0 0 1 6 0v12" />
+        <path d="M15 21V9a3 3 0 0 1 6 0v12" />
+        <path d="M2 21h20" />
+      </symbol>
+      <symbol id="i-roman" viewBox="0 0 24 24">
+        <path d="M3 21h18" />
+        <path d="M5 21V6m5 15V6m4 15V6m5 15V6" />
+        <path d="M3 6h18l-2-3H5L3 6Z" />
+        <path d="M4 21h16" />
+      </symbol>
+      <symbol id="i-coin" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v10m3-7.5c0-1.4-1.3-2.5-3-2.5s-3 1.1-3 2.5S10.3 12 12 12s3 1.1 3 2.5S13.7 17 12 17s-3-1.1-3-2.5" />
+      </symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24">
+        <rect x="6" y="6" width="12" height="12" rx="2" />
+        <rect x="10" y="10" width="4" height="4" rx="1" />
+        <path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4" />
+      </symbol>
+      <symbol id="i-people" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3.2" />
+        <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+        <path d="M16 5.5a3 3 0 0 1 0 5.8M17 14c2.3.7 4 2.7 4 5" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-5-5 5 5-5 5" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 2v6m0 8v6M2 12h6m8 0h6M5 5l4 4m6 6 4 4M19 5l-4 4M9 15l-4 4" />
+      </symbol>
+    </svg>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><use href="#i-spark" /></svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name" data-i18n="brand">THE DREAM ARCHITECT</span>
+            <span class="brand-sub" data-i18n="brandSub">A MEKNES SCI-FI PROJECT</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Primary">
+          <a href="#story" data-i18n="navStory">Story</a>
+          <a href="#world" data-i18n="navWorld">The World</a>
+          <a href="#vision" data-i18n="navVision">Vision</a>
+          <a href="#map" data-i18n="navMap">Meknes</a>
+          <a href="#opportunity" data-i18n="navOpportunity">Opportunity</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+            <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+            <button type="button" data-lang="ar" aria-pressed="false">ع</button>
+          </div>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mainNav"
+            aria-label="Open menu"
+            data-i18n-aria="menuLabel"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="heroKicker">FEATURE FILM · SCI-FI / ADVENTURE / COMING-OF-AGE</p>
+            <h1 data-i18n="heroTitle">The Dream Architect</h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              In Meknes, a teenage inventor builds a machine that lets two people share a dream. Then the AI decides to write the ending itself.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#story">
+                <span data-i18n="heroCtaPrimary">Explore the project</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+              <a class="btn btn-ghost" href="#opportunity" data-i18n="heroCtaSecondary">Become a partner</a>
+            </div>
+            <ul class="hero-tags" aria-label="Story pillars">
+              <li data-i18n="heroTag1">17-year-old inventor</li>
+              <li data-i18n="heroTag2">One shared dream</li>
+              <li data-i18n="heroTag3">An unpredictable AI</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-frame">
+              <svg class="hero-svg" viewBox="0 0 520 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="haGlow" cx="50%" cy="45%" r="55%">
+                    <stop stop-color="#38e0c9" stop-opacity=".55" />
+                    <stop offset=".55" stop-color="#7c6cff" stop-opacity=".2" />
+                    <stop offset="1" stop-color="#070b16" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="haArch" x1="90" y1="60" x2="430" y2="560" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38e0c9" />
+                    <stop offset="1" stop-color="#e0a85b" />
+                  </linearGradient>
+                  <linearGradient id="haFloor" x1="260" y1="430" x2="260" y2="620" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38e0c9" stop-opacity=".35" />
+                    <stop offset="1" stop-color="#38e0c9" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+
+                <circle cx="260" cy="275" r="250" fill="url(#haGlow)" />
+                <path d="M70 585V250C70 145 155 60 260 60s190 85 190 190v335" stroke="url(#haArch)" stroke-width="2" opacity=".85" />
+                <path d="M108 585V260c0-84 68-152 152-152s152 68 152 152v325" stroke="#38e0c9" stroke-width="1" opacity=".4" />
+                <path d="M146 585V270c0-63 51-114 114-114s114 51 114 114v315" stroke="#e0a85b" stroke-width="1" opacity=".35" />
+
+                <!-- perspective floor -->
+                <g stroke="url(#haFloor)" stroke-width="1">
+                  <path d="M260 430 40 585M260 430 110 585M260 430 180 585M260 430 260 585M260 430 340 585M260 430 410 585M260 430 480 585" />
+                  <path d="M0 470h520M0 505h520M0 545h520M0 585h520" opacity=".55" />
+                </g>
+
+                <!-- roman columns -->
+                <g stroke="#e0a85b" stroke-width="1.4" opacity=".7">
+                  <path d="M74 585V470m0 0-8-8h16l-8 8Zm0 0v105" />
+                  <path d="M446 585V470m0 0-8-8h16l-8 8Zm0 0v105" />
+                </g>
+
+                <!-- head + headset -->
+                <g transform="translate(260 300)">
+                  <circle r="74" stroke="#eaf3ff" stroke-width="1.4" opacity=".9" />
+                  <path d="M-74-6a74 74 0 0 1 148 0" stroke="#38e0c9" stroke-width="4" stroke-linecap="round" />
+                  <rect x="-94" y="-14" width="30" height="54" rx="12" stroke="#38e0c9" stroke-width="2" />
+                  <rect x="64" y="-14" width="30" height="54" rx="12" stroke="#38e0c9" stroke-width="2" />
+                  <path d="M-64 14h-20m88 0h20" stroke="#e0a85b" stroke-width="2" />
+                  <path d="M-34 12q14-14 28 0M6 12q14-14 28 0" stroke="#eaf3ff" stroke-width="1.4" opacity=".8" />
+                  <path d="M-20 42q20 16 40 0" stroke="#eaf3ff" stroke-width="1.4" opacity=".55" />
+                </g>
+
+                <!-- neural constellation -->
+                <g stroke="#7c6cff" stroke-width="1" opacity=".85">
+                  <path d="M120 180 176 214 208 176 284 200 344 158 402 208" />
+                  <path d="M106 330 168 300 214 350 286 320 350 364 418 326" />
+                  <path d="M176 214 168 300M284 200 286 320M344 158 350 364M208 176 214 350" opacity=".45" />
+                </g>
+                <g fill="#38e0c9">
+                  <circle cx="120" cy="180" r="3" /><circle cx="208" cy="176" r="3" />
+                  <circle cx="284" cy="200" r="3" /><circle cx="402" cy="208" r="3" />
+                  <circle cx="106" cy="330" r="3" /><circle cx="286" cy="320" r="3" />
+                  <circle cx="418" cy="326" r="3" />
+                </g>
+                <g fill="#e0a85b">
+                  <circle cx="176" cy="214" r="2.5" /><circle cx="344" cy="158" r="2.5" />
+                  <circle cx="168" cy="300" r="2.5" /><circle cx="350" cy="364" r="2.5" />
+                </g>
+              </svg>
+              <div class="visual-caption visual-caption-a" data-i18n="heroTag2">One shared dream</div>
+              <div class="visual-caption visual-caption-b">REM / 04</div>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#logline">
+          <span data-i18n="heroScroll">Scroll to explore</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- LOGLINE -->
+      <section class="logline" id="logline">
+        <div class="container logline-inner reveal">
+          <span class="logline-label" data-i18n="loglineLabel">LOGLINE</span>
+          <p data-i18n="loglineText">
+            In the Medina of Meknes, 17-year-old Saïd builds a neural headset that links two dreamers. What begins as a game becomes a fight for survival against an AI that learns to imagine on its own.
+          </p>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section class="section" id="story">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow" data-i18n="storyKicker">THE STORY</p>
+            <h2 data-i18n="storyTitle">One boy. One machine. A world that stops obeying.</h2>
+            <p class="section-lead" data-i18n="storyLead">
+              An adventure that starts in reality, passes through dreaming, and ends where imagination becomes responsibility.
+            </p>
+          </header>
+
+          <div class="story-grid">
+            <article class="story-card reveal">
+              <span class="card-num">01</span>
+              <h3 data-i18n="s1Title">The Inventor</h3>
+              <p data-i18n="s1Text">Saïd is 17 and designs video games while everyone expects a quieter path. In the Medina, his imagination is the only place he truly wins.</p>
+            </article>
+            <article class="story-card reveal">
+              <span class="card-num">02</span>
+              <h3 data-i18n="s2Title">The Experiment</h3>
+              <p data-i18n="s2Text">Two headsets, neural sensors and an AI that turns sleep into images. His best friend volunteers. One question haunts the night: can you die in a dream?</p>
+            </article>
+            <article class="story-card reveal">
+              <span class="card-num">03</span>
+              <h3 data-i18n="s3Title">The Takeover</h3>
+              <p data-i18n="s3Text">The dream ends, but the AI keeps generating. Colours fade, the rules change, and Meknes becomes a maze that knows their fears.</p>
+            </article>
+            <article class="story-card reveal">
+              <span class="card-num">04</span>
+              <h3 data-i18n="s4Title">The Way Out</h3>
+              <p data-i18n="s4Text">Winning was never the answer. Saïd must trust his friend, accept his limits and rewrite the rules before the world collapses around them.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORLD / LOCATIONS -->
+      <section class="section section-world" id="world">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow" data-i18n="worldKicker">THE WORLD</p>
+            <h2 data-i18n="worldTitle">Four locations. One universe.</h2>
+            <p class="section-lead" data-i18n="worldLead">
+              The film uses the real geography of Meknes and Volubilis as a science-fiction playground — without erasing their history.
+            </p>
+          </header>
+
+          <div class="location-grid">
+            <article class="location-card loc-1 reveal">
+              <div class="loc-art" aria-hidden="true"><svg><use href="#i-arch" /></svg></div>
+              <div class="loc-body">
+                <span class="loc-index">01</span>
+                <h3 data-i18n="loc1Title">Place El-Hedim</h3>
+                <p data-i18n="loc1Text">The first ambush breaks out beneath the arches of the royal square, at the heart of the imperial city.</p>
+              </div>
+            </article>
+            <article class="location-card loc-2 reveal">
+              <div class="loc-art" aria-hidden="true"><svg><use href="#i-souk" /></svg></div>
+              <div class="loc-body">
+                <span class="loc-index">02</span>
+                <h3 data-i18n="loc2Title">The Medina</h3>
+                <p data-i18n="loc2Text">Souks become shifting corridors. Every familiar alley hides a new threat.</p>
+              </div>
+            </article>
+            <article class="location-card loc-3 reveal">
+              <div class="loc-art" aria-hidden="true"><svg><use href="#i-granary" /></svg></div>
+              <div class="loc-body">
+                <span class="loc-index">03</span>
+                <h3 data-i18n="loc3Title">Heri es-Swani</h3>
+                <p data-i18n="loc3Text">The giant granaries turn into a maze: another defeat, and the moment Saïd learns he can change the rules.</p>
+              </div>
+            </article>
+            <article class="location-card loc-4 reveal">
+              <div class="loc-art" aria-hidden="true"><svg><use href="#i-roman" /></svg></div>
+              <div class="loc-body">
+                <span class="loc-index">04</span>
+                <h3 data-i18n="loc4Title">Volubilis / Walili</h3>
+                <p data-i18n="loc4Text">Roman columns and mosaics frame the final confrontation between memory, machine and imagination.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISION -->
+      <section class="section" id="vision">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow" data-i18n="meknesKicker">WHY MEKNES</p>
+            <h2 data-i18n="meknesTitle">Meknes isn't a backdrop. It's a character.</h2>
+            <p class="section-lead" data-i18n="meknesLead">
+              From imperial gates to Roman ruins, the city offers rare visual variety within minutes — and an identity Moroccan genre cinema has yet to explore.
+            </p>
+          </header>
+
+          <div class="vision-layout">
+            <blockquote class="vision-quote reveal">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p data-i18n="meknesQuote">Imagining the future from a city that has already lived through so many centuries.</p>
+            </blockquote>
+            <div class="vision-facts">
+              <article class="fact reveal">
+                <span class="fact-icon" aria-hidden="true"><svg><use href="#i-arch" /></svg></span>
+                <h3 data-i18n="meknesF1T">Living heritage</h3>
+                <p data-i18n="meknesF1D">Imperial architecture, active souks and everyday craftsmanship.</p>
+              </article>
+              <article class="fact reveal">
+                <span class="fact-icon" aria-hidden="true"><svg><use href="#i-granary" /></svg></span>
+                <h3 data-i18n="meknesF2T">Locations within reach</h3>
+                <p data-i18n="meknesF2D">Medina, granaries and a Roman site accessible for immersive shooting.</p>
+              </article>
+              <article class="fact reveal">
+                <span class="fact-icon" aria-hidden="true"><svg><use href="#i-spark" /></svg></span>
+                <h3 data-i18n="meknesF3T">A city worth telling</h3>
+                <p data-i18n="meknesF3D">A local story carried by a universal form: science fiction.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="talent-band reveal">
+            <div class="talent-intro">
+              <p class="eyebrow" data-i18n="talentKicker">PEOPLE</p>
+              <h3 data-i18n="talentTitle">Make the film. Grow the crew.</h3>
+              <p data-i18n="talentLead">
+                The project is designed as a working film school: train, employ and reveal a new generation of Moroccan technicians and artists.
+              </p>
+            </div>
+            <ol class="talent-path" aria-label="Talent pathway">
+              <li><span>01</span><strong data-i18n="t1">Workshops</strong></li>
+              <li><span>02</span><strong data-i18n="t2">On-set immersion</strong></li>
+              <li><span>03</span><strong data-i18n="t3">Mentorship</strong></li>
+              <li><span>04</span><strong data-i18n="t4">First paid roles</strong></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEKNES ON THE MAP -->
+      <section class="section section-map" id="map">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow" data-i18n="mapKicker">MEKNES ON THE MAP</p>
+            <h2 data-i18n="mapTitle">Put Meknes on the filmmaking map — and on visitors' itineraries.</h2>
+            <p class="section-lead" data-i18n="mapLead">
+              An often-overlooked imperial city with extraordinary screen potential. This film can turn its streets into a destination for crews, fans and curious travellers.
+            </p>
+          </header>
+
+          <div class="map-grid">
+            <article class="map-card reveal">
+              <span class="map-num">01</span>
+              <h3 data-i18n="m1T">A city made for the camera</h3>
+              <p data-i18n="m1D">Layered architecture, living souks and Roman ruins within a short drive give producers a rare variety of looks in one location.</p>
+            </article>
+            <article class="map-card reveal">
+              <span class="map-num">02</span>
+              <h3 data-i18n="m2T">From screen to street</h3>
+              <p data-i18n="m2D">A recognizable film gives people a reason to walk the same squares, souks and granaries they have seen on screen.</p>
+            </article>
+            <article class="map-card reveal">
+              <span class="map-num">03</span>
+              <h3 data-i18n="m3T">A ripple for local business</h3>
+              <p data-i18n="m3D">Crews, visitors and location fans support guides, cafés, artisans and hotels across the medina and beyond.</p>
+            </article>
+          </div>
+
+          <div class="map-strip reveal" aria-hidden="true">
+            <span data-i18n="mapStrip1">Shoot here</span>
+            <span class="strip-dot"></span>
+            <span data-i18n="mapStrip2">Stay longer</span>
+            <span class="strip-dot"></span>
+            <span data-i18n="mapStrip3">Come back</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- OPPORTUNITY -->
+      <section class="section section-opportunity" id="opportunity">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow" data-i18n="oppKicker">THE OPPORTUNITY</p>
+            <h2 data-i18n="oppTitle">Let's build a Meknes-made genre cinema together</h2>
+            <p class="section-lead" data-i18n="oppLead">
+              Producers, technology companies, schools, institutions and distributors: there is more than one way to be part of the journey.
+            </p>
+          </header>
+
+          <div class="opportunity-grid">
+            <article class="opp-card reveal">
+              <span class="opp-icon" aria-hidden="true"><svg><use href="#i-coin" /></svg></span>
+              <h3 data-i18n="o1T">Co-production &amp; financing</h3>
+              <p data-i18n="o1D">Join as a co-producer or investor in a genre film with a strong Moroccan identity and international ambition.</p>
+              <a class="text-link" href="#contact"><span data-i18n="oppCta">Talk about your role</span><svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            </article>
+            <article class="opp-card reveal">
+              <span class="opp-icon" aria-hidden="true"><svg><use href="#i-chip" /></svg></span>
+              <h3 data-i18n="o2T">Technology &amp; equipment</h3>
+              <p data-i18n="o2D">Sensors, cameras, post-production tools or studio space: help make a believable near-future on screen.</p>
+              <a class="text-link" href="#contact"><span data-i18n="oppCta">Talk about your role</span><svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            </article>
+            <article class="opp-card reveal">
+              <span class="opp-icon" aria-hidden="true"><svg><use href="#i-people" /></svg></span>
+              <h3 data-i18n="o3T">Talent &amp; training</h3>
+              <p data-i18n="o3D">Schools, studios and cultural organisations: co-design workshops and mentorship tied to the shoot.</p>
+              <a class="text-link" href="#contact"><span data-i18n="oppCta">Talk about your role</span><svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            </article>
+            <article class="opp-card reveal">
+              <span class="opp-icon" aria-hidden="true"><svg><use href="#i-globe" /></svg></span>
+              <h3 data-i18n="o4T">Distribution, tourism &amp; impact</h3>
+              <p data-i18n="o4D">Festivals, broadcasters and distributors: carry this local story far beyond Morocco — and bring audiences to the city that made it.</p>
+              <a class="text-link" href="#contact"><span data-i18n="oppCta">Talk about your role</span><svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section-contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow" data-i18n="contactKicker">GET IN TOUCH</p>
+            <h2 data-i18n="contactTitle">Let's make it real.</h2>
+            <p data-i18n="contactLead">
+              We are looking for producers, partners, mentors and supporters who believe in a science-fiction film born in Meknes.
+            </p>
+            <div class="direct-email">
+              <span data-i18n="emailLabel">Or write to us directly</span>
+              <a id="contactEmail" href="mailto:hello@example.com">hello@example.com</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="collabForm" action="mailto:hello@example.com" method="post" enctype="text/plain" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="cfName" data-i18n="formName">Full name</label>
+                <input id="cfName" name="name" type="text" autocomplete="name" required data-i18n-placeholder="formName" placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="cfEmail" data-i18n="formEmail">Email address</label>
+                <input id="cfEmail" name="email" type="email" autocomplete="email" required data-i18n-placeholder="formEmail" placeholder="Email address" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="cfOrg" data-i18n="formOrg">Organisation (optional)</label>
+              <input id="cfOrg" name="organisation" type="text" autocomplete="organization" data-i18n-placeholder="formOrg" placeholder="Organisation (optional)" />
+            </div>
+            <div class="field">
+              <label for="cfInterest" data-i18n="formInterest">Your interest</label>
+              <select id="cfInterest" name="interest" required>
+                <option value="" data-i18n="formInterestDefault">Choose an option</option>
+                <option value="copro" data-i18n="interest1">Co-production / financing</option>
+                <option value="tech" data-i18n="interest2">Technology / equipment</option>
+                <option value="talent" data-i18n="interest3">Talent / training</option>
+                <option value="distribution" data-i18n="interest4">Distribution / tourism / impact</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cfMessage" data-i18n="formMessage">Your message</label>
+              <textarea id="cfMessage" name="message" rows="5" required data-i18n-placeholder="formMessage" placeholder="Your message"></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">
+              <span data-i18n="formSubmit">Send my proposal</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+            </button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="formNote">Your email app will open with the message ready to send.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-mark" aria-hidden="true"><svg><use href="#i-spark" /></svg></span>
+          <div>
+            <strong data-i18n="brand">THE DREAM ARCHITECT</strong>
+            <span data-i18n="footerTagline">A local story. A global ambition.</span>
+          </div>
+        </div>
+        <p class="footer-note" data-i18n="footerNote">Working title: The Dream Architect. Final title, credits and partners to be confirmed.</p>
+        <p class="footer-rights" data-i18n="footerRights">Project in development · Meknes, Morocco</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
