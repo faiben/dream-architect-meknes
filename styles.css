@@ -1147,6 +1147,10 @@ html[lang="ar"] .contact-copy h2 {
   margin-bottom: 8px;
 }
 
+.direct-email .direct-label {
+  margin-top: 20px;
+}
+
 .direct-email a {
   color: var(--teal);
   font-size: 1.15rem;

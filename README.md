@@ -21,7 +21,7 @@ Then visit `http://localhost:8080`.
 
 ## Before publishing
 
-1. **Contact email** — open `app.js` and replace `CONTACT_EMAIL = "hello@example.com"` with the real production address. The same value is applied to the visible email link and the contact form.
+1. **Contact details** — `app.js` currently uses `faical.benhaida@gmail.com`, and the contact section also lists `+212 724821739`. Update these if the production contact details change.
 2. **Title** — the treatment lists a placeholder working title. The site uses **The Dream Architect** / **L'Architecte des Rêves** / **مهندس الأحلام** as a suggested brand. Update `heroTitle`, `brand`, `footerNote` and meta strings in `app.js` if a different title is chosen.
 3. **Links & legal details** — add distribution links, social links and any partnership deck or pitch document as needed.
 

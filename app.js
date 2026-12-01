@@ -4,7 +4,7 @@
    Replace CONTACT_EMAIL below with the real production address.
    ============================================================ */
 
-const CONTACT_EMAIL = "hello@example.com"; // TODO: replace with the real contact address
+const CONTACT_EMAIL = "faical.benhaida@gmail.com";
 const STORAGE_KEY = "dream-architect-lang";
 
 const translations = {
@@ -111,6 +111,7 @@ const translations = {
     contactTitle: "Let's make it real.",
     contactLead: "We are looking for producers, partners, mentors and supporters who believe in a science-fiction film born in Meknes.",
     emailLabel: "Or write to us directly",
+    phoneLabel: "Or call us",
     formName: "Full name",
     formEmail: "Email address",
     formOrg: "Organisation (optional)",
@@ -232,6 +233,7 @@ const translations = {
     contactTitle: "Faisons-en une réalité.",
     contactLead: "Nous cherchons des producteurs, des partenaires, des mentors et des soutiens qui croient en un film de science-fiction né à Meknès.",
     emailLabel: "Ou écrivez-nous directement",
+    phoneLabel: "Ou appelez-nous",
     formName: "Nom complet",
     formEmail: "Adresse e-mail",
     formOrg: "Organisation (facultatif)",
@@ -353,6 +355,7 @@ const translations = {
     contactTitle: "لنجعلها حقيقة.",
     contactLead: "نبحث عن منتجين وشركاء ومرشدين وداعمين يؤمنون بفيلم خيال علمي وُلد في مكناس.",
     emailLabel: "أو اكتبوا لنا مباشرة",
+    phoneLabel: "أو اتصل بنا",
     formName: "الاسم الكامل",
     formEmail: "البريد الإلكتروني",
     formOrg: "المنظمة (اختياري)",
